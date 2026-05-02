@@ -1,0 +1,8 @@
+name: cdp-poc-server
+services:
+- name: web
+  run_command: python server.py
+  environment_slug: python
+  instance_size_slug: basic-xxs
+  instance_count: 1
+  http_port: 8080
